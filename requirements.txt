@@ -1,0 +1,13 @@
+# Core Python dependencies for the ZEEX AI Sales Coach POC
+# Keep the PyTorch version supplied by Kaggle when it is compatible with
+# the notebook's CUDA runtime. Install a matching PyTorch build separately
+# only if the environment requires it.
+
+openai-whisper
+transformers
+accelerate
+bitsandbytes
+gradio
+
+# FFmpeg is a system executable, not a Python package.
+# Ensure it is installed and available on PATH in the runtime.
